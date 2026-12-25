@@ -8,7 +8,7 @@ Rules the team agreed on for this repository. Everyone must follow them.
   changes go through a Pull Request.
 - **PRs required** before merging, targeting `master`.
 - **At least 1 approving review** required before merge.
-- **CI must pass** (the `ci` status check) before a PR can be merged.
+- **CI must pass** (the `lint` status check) before a PR can be merged.
 - **Branch must be up to date** with `master` before merging.
 - **No force-pushes and no deletions** of `master`.
 - **Squash merge only** — a PR is merged as a single commit onto `master`
